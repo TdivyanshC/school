@@ -22,7 +22,7 @@ const programmes = [
     title: "Secondary School",
     subtitle: "Ages 11–16 · GCSE Pathway",
     icon: GraduationCap,
-    image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&h=400&fit=crop",
     description:
       "Rigorous academic preparation combined with character development. Students follow the Cambridge IGCSE pathway while exploring their passions through diverse enrichment programmes.",
     subjects: ["IGCSE Sciences", "Mathematics", "English Literature", "History", "Languages", "Computer Science", "Business Studies"],
@@ -46,7 +46,7 @@ const programmes = [
     title: "International Foundation",
     subtitle: "UK University Preparation",
     icon: Globe,
-    image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=600&h=400&fit=crop",
     description:
       "A dedicated programme for international students seeking entry to top UK universities. Combines academic preparation with English language mastery and cultural immersion.",
     subjects: ["Academic English", "IELTS Prep", "Study Skills", "UK Culture", "Research Methods", "Personal Statement", "University Applications"],

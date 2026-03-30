@@ -18,7 +18,7 @@ const campusImages = [
     caption: "World-Class Campus",
   },
   {
-    src: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&h=600&fit=crop",
+    src: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1200&h=600&fit=crop",
     alt: "Graduation ceremony at UK Elite International",
     caption: "Graduation Day",
   },
