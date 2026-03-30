@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { gsap, ScrollTrigger } from "@/lib/gsap";
+import { ScrollTrigger } from "@/lib/gsap";
 import { BookOpen, GraduationCap, Award, Globe, ChevronDown, ArrowRight } from "lucide-react";
 
 const programmes = [
@@ -92,7 +92,7 @@ export default function Academics() {
             Academic Pathways
           </h2>
           <p className="font-dm-sans text-foreground/60 text-lg max-w-2xl mx-auto leading-relaxed">
-            From foundational learning to world-class university preparation, we offer comprehensive educational pathways tailored to every stage of your child's journey.
+            From foundational learning to world-class university preparation, we offer comprehensive educational pathways tailored to every stage of your child&apos;s journey.
           </p>
         </div>
 
@@ -200,7 +200,7 @@ export default function Academics() {
         {/* Bottom note */}
         <div className="text-center mt-12">
           <p className="font-dm-sans text-foreground/50 text-sm">
-            Not sure which pathway is right?{' '}
+            Not sure which pathway is right?{" "}
             <a href="#" className="text-accent hover:text-accent-light transition-colors underline underline-offset-4" data-hover>
               Speak with our admissions team
             </a>
